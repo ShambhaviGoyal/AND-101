@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cineverse</string>
+    <string name="theme_change">Change Theme</string>
+    <string name="search">Search: </string>
+    <string name="example">Example</string>
+    <string name="movie_title">Movie Title</string>
+</resources>
